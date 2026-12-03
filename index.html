@@ -124,10 +124,126 @@ footer {
 
 <script>
 
+
 function showModule(module) {
-  const notes = {
-    "Osteology": `
-      <h2>OSTEOLOGY</h2>
+  const content = document.getElementById("moduleContent");
+
+  if (module === "Osteology") {
+    content.innerHTML = `
+      <h2>Osteology</h2>
+      <h3>Introduction</h3>
+      <p>Osteology is the study of bones.</p>
+
+      <h3>Functions of Bones</h3>
+      <ul>
+        <li>Support</li>
+        <li>Protection</li>
+        <li>Movement</li>
+        <li>Blood cell production</li>
+        <li>Mineral storage</li>
+      </ul>
+
+      <h3>Osteology MCQ Quiz</h3>
+      <div id="questions"></div>
+      <button type="button" onclick="markBoneQuiz()">
+        Submit Answers
+      </button>
+      <h3 id="quizResult"></h3>
+    `;
+
+    loadBoneQuiz();
+  } else {
+    content.innerHTML = "<h2>" + module + "</h2><p>Notes coming soon.</p>";
+  }
+}
+
+const boneQuestions = [
+  {
+    q: "How many bones are in an adult human skeleton?",
+    o: ["106", "206", "306", "406"],
+    a: 1
+  },
+  {
+    q: "Which is the longest bone in the body?",
+    o: ["Humerus", "Tibia", "Femur", "Radius"],
+    a: 2
+  },
+  {
+    q: "Which bone protects the brain?",
+    o: ["Scapula", "Skull", "Femur", "Sternum"],
+    a: 1
+  },
+  {
+    q: "Which bone is found in the arm?",
+    o: ["Humerus", "Femur", "Fibula", "Patella"],
+    a: 0
+  },
+  {
+    q: "Which bone forms the forehead?",
+    o: ["Parietal", "Temporal", "Frontal", "Occipital"],
+    a: 2
+  },
+  {
+    q: "Which bone is in the thigh?",
+    o: ["Tibia", "Femur", "Ulna", "Radius"],
+    a: 1
+  },
+  {
+    q: "Which bone is commonly called the kneecap?",
+    o: ["Patella", "Fibula", "Talus", "Calcaneus"],
+    a: 0
+  },
+  {
+    q: "How many pairs of ribs are normally present?",
+    o: ["10", "11", "12", "13"],
+    a: 2
+  },
+  {
+    q: "Which bone is the collarbone?",
+    o: ["Scapula", "Clavicle", "Sternum", "Humerus"],
+    a: 1
+  },
+  {
+    q: "Which bone is located in the leg?",
+    o: ["Tibia", "Radius", "Ulna", "Humerus"],
+    a: 0
+  }
+];
+
+function loadBoneQuiz() {
+  const area = document.getElementById("questions");
+  if (!area) return;
+
+  area.innerHTML = boneQuestions.map((item, i) => `
+    <div style="margin-bottom:18px">
+      <p><b>${i + 1}. ${item.q}</b></p>
+      ${item.o.map((option, j) => `
+        <label style="display:block">
+          <input type="radio" name="q${i}" value="${j}">
+          ${String.fromCharCode(65 + j)}. ${option}
+        </label>
+      `).join("")}
+    </div>
+  `).join("");
+}
+
+function markBoneQuiz() {
+  let score = 0;
+
+  boneQuestions.forEach((item, i) => {
+    const selected = document.querySelector(
+      'input[name="q' + i + '"]:checked'
+    );
+
+    if (selected && Number(selected.value) === item.a) {
+      score++;
+    }
+  });
+
+  document.getElementById("quizResult").textContent =
+    "Your score: " + score + " / " + boneQuestions.length;
+}
+
     
 </script>
 </body>
