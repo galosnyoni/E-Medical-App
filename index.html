@@ -101,6 +101,35 @@ footer {
 <p>© 2026 E-Medical App</p>
 </footer>
 
+
+<section id="anatomy" style="padding:20px; font-family:Arial;">
+  <h1>E-Medical App</h1>
+  <h2>Medical Knowledge Hub</h2>
+  <p>Welcome to your Anatomy learning dashboard.</p>
+
+  <div>
+    <h3>Anatomy Modules</h3>
+    <button onclick="showModule('Osteology')">Osteology</button>
+    <button onclick="showModule('Arthrology')">Arthrology</button>
+    <button onclick="showModule('Myology')">Myology</button>
+    <button onclick="showModule('Neuroanatomy')">Neuroanatomy</button>
+    <button onclick="showModule('Cardiovascular System')">Cardiovascular System</button>
+    <button onclick="showModule('Respiratory System')">Respiratory System</button>
+  </div>
+
+  <div id="moduleContent" style="margin-top:20px;">
+    Select an Anatomy module to begin.
+  </div>
+</section>
+
+<script>
+function showModule(module) {
+  document.getElementById("moduleContent").innerHTML =
+    "<h2>" + module + "</h2>" +
+    "<p>Medical notes and learning materials for " +
+    module + " will appear here.</p>";
+}
+</script>
 </body>
 </html>
 
