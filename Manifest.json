@@ -1,0 +1,12 @@
+
+{
+  "name": "E-Medical App",
+  "short_name": "E-Medical",
+  "description": "Medical Knowledge Hub",
+  "start_url": "/E-Medical-App/",
+  "scope": "/E-Medical-App/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#075985",
+  "orientation": "portrait"
+}
