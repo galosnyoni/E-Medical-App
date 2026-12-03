@@ -335,6 +335,20 @@ function markBoneQuiz() {
 
     
 </script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register(
+      "/E-Medical-App/service-worker.js"
+    ).then(function () {
+      console.log("E-Medical App is ready");
+    }).catch(function (error) {
+      console.log("Service Worker error:", error);
+    });
+  });
+}
+</script>
 </body>
 </html>
 
