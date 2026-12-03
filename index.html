@@ -128,107 +128,106 @@ footer {
 function showModule(module) {
   const content = document.getElementById("moduleContent");
 
-  
-if (module === "Osteology") {
-  content.innerHTML = `
-    <h2>DEEP OSTELOGY NOTES</h2>
+  if (module === "Osteology") {
+    content.innerHTML = `
+      <h2>DEEP OSTELOGY NOTES</h2>
 
-    <h3>1. Introduction to Osteology</h3>
-    <p>Osteology is the branch of anatomy concerned with
-    the study of bones, their structure, development,
-    functions and clinical importance.</p>
+      <h3>1. Introduction to Osteology</h3>
+      <p>Osteology is the branch of anatomy concerned with
+      the study of bones, their structure, development and functions.</p>
 
-    <h3>2. Functions of Bones</h3>
-    <ul>
-      <li>Support: provides a framework for the body.</li>
-      <li>Protection: protects vital organs.</li>
-      <li>Movement: acts as levers for muscles.</li>
-      <li>Mineral storage: stores calcium and phosphate.</li>
-      <li>Haematopoiesis: produces blood cells in red bone marrow.</li>
-      <li>Fat storage: yellow marrow stores fat.</li>
-    </ul>
+      <h3>2. Functions of Bones</h3>
+      <ul>
+        <li>Support and body framework</li>
+        <li>Protection of vital organs</li>
+        <li>Movement and locomotion</li>
+        <li>Storage of calcium and phosphate</li>
+        <li>Blood cell production</li>
+        <li>Fat storage in yellow marrow</li>
+      </ul>
 
-    <h3>3. Classification of Bones</h3>
-    <ul>
-      <li>Long bones: femur, humerus and tibia.</li>
-      <li>Short bones: carpals and tarsals.</li>
-      <li>Flat bones: sternum, ribs and parietal bone.</li>
-      <li>Irregular bones: vertebrae.</li>
-      <li>Sesamoid bones: patella.</li>
-      <li>Pneumatic bones: frontal and maxillary bones.</li>
-    </ul>
+      <h3>3. Classification of Bones</h3>
+      <ul>
+        <li>Long bones: Femur, humerus</li>
+        <li>Short bones: Carpals, tarsals</li>
+        <li>Flat bones: Sternum, ribs</li>
+        <li>Irregular bones: Vertebrae</li>
+        <li>Sesamoid bones: Patella</li>
+        <li>Pneumatic bones: Frontal, maxilla</li>
+      </ul>
 
-    <h3>4. Structure of a Long Bone</h3>
-    <ul>
-      <li>Diaphysis: shaft of the bone.</li>
-      <li>Epiphysis: expanded end of the bone.</li>
-      <li>Metaphysis: region between shaft and epiphysis.</li>
-      <li>Periosteum: outer covering of bone.</li>
-      <li>Endosteum: lining of internal bone surfaces.</li>
-      <li>Medullary cavity: contains bone marrow.</li>
-      <li>Articular cartilage: covers joint surfaces.</li>
-    </ul>
+      <h3>4. Structure of a Long Bone</h3>
+      <ul>
+        <li>Diaphysis: shaft</li>
+        <li>Epiphysis: expanded ends</li>
+        <li>Metaphysis: region between diaphysis and epiphysis</li>
+        <li>Periosteum: outer covering</li>
+        <li>Endosteum: internal lining</li>
+        <li>Medullary cavity: contains marrow</li>
+        <li>Articular cartilage: covers joint surfaces</li>
+      </ul>
 
-    <h3>5. Bone Cells</h3>
-    <ul>
-      <li>Osteoblasts: form new bone.</li>
-      <li>Osteocytes: maintain bone tissue.</li>
-      <li>Osteoclasts: resorb bone.</li>
-      <li>Osteoprogenitor cells: develop into osteoblasts.</li>
-    </ul>
+      <h3>5. Bone Cells</h3>
+      <ul>
+        <li>Osteoblasts: bone formation</li>
+        <li>Osteocytes: bone maintenance</li>
+        <li>Osteoclasts: bone resorption</li>
+        <li>Osteoprogenitor cells: precursors of osteoblasts</li>
+      </ul>
 
-    <h3>6. Types of Bone Tissue</h3>
-    <ul>
-      <li>Compact bone: dense outer bone tissue.</li>
-      <li>Cancellous bone: spongy bone containing trabeculae.</li>
-    </ul>
+      <h3>6. Types of Bone Tissue</h3>
+      <ul>
+        <li>Compact bone: dense bone tissue</li>
+        <li>Cancellous bone: spongy bone with trabeculae</li>
+      </ul>
 
-    <h3>7. Ossification</h3>
-    <p>Ossification is the process of bone formation.</p>
-    <ul>
-      <li>Intramembranous ossification: bone develops directly from mesenchymal tissue.</li>
-      <li>Endochondral ossification: bone replaces a cartilage model.</li>
-    </ul>
+      <h3>7. Ossification</h3>
+      <ul>
+        <li>Intramembranous ossification: direct bone formation from mesenchyme</li>
+        <li>Endochondral ossification: bone replaces a cartilage model</li>
+      </ul>
 
-    <h3>8. Blood Supply of Bones</h3>
-    <ul>
-      <li>Nutrient arteries supply the medullary cavity and inner bone.</li>
-      <li>Periosteal arteries supply the outer part of bone.</li>
-      <li>Metaphyseal and epiphyseal arteries supply the ends of long bones.</li>
-    </ul>
+      <h3>8. Blood Supply of Bones</h3>
+      <ul>
+        <li>Nutrient arteries</li>
+        <li>Periosteal arteries</li>
+        <li>Metaphyseal arteries</li>
+        <li>Epiphyseal arteries</li>
+      </ul>
 
-    <h3>9. Clinical Correlations</h3>
-    <ul>
-      <li>Fracture: break in bone continuity.</li>
-      <li>Osteoporosis: reduced bone mass and increased fracture risk.</li>
-      <li>Rickets: defective mineralisation of growing bones.</li>
-      <li>Osteomyelitis: infection of bone.</li>
-      <li>Delayed union: slow healing of a fracture.</li>
-    </ul>
+      <h3>9. Clinical Correlations</h3>
+      <ul>
+        <li>Fracture: break in bone continuity</li>
+        <li>Osteoporosis: reduced bone mass</li>
+        <li>Rickets: defective mineralisation</li>
+        <li>Osteomyelitis: bone infection</li>
+        <li>Delayed union: slow fracture healing</li>
+      </ul>
 
-    <h3>10. Important Anatomical Examples</h3>
-    <ul>
-      <li>Femur: longest bone in the body.</li>
-      <li>Stapes: smallest bone in the body.</li>
-      <li>Patella: largest sesamoid bone.</li>
-      <li>Hyoid: bone that does not articulate directly with another bone.</li>
-    </ul>
-  `;
+      <h3>10. Important Anatomical Facts</h3>
+      <ul>
+        <li>Femur: longest bone</li>
+        <li>Stapes: smallest bone</li>
+        <li>Patella: largest sesamoid bone</li>
+        <li>Hyoid: does not articulate directly with another bone</li>
+      </ul>
+
+      <hr>
+      <h2>OSTEOLOGY MCQ QUIZ</h2>
+      <div id="questions"></div>
+      <button type="button" onclick="markBoneQuiz()">Submit Answers</button>
+      <h3 id="quizResult"></h3>
+    `;
+
+    loadBoneQuiz();
+
+  } else {
+    content.innerHTML =
+      "<h2>" + module + "</h2><p>Notes coming soon.</p>";
+  }
 }
 
-    content.innerHTML = `
-      <h2>Osteology</h2>
-      <h3>Introduction</h3>
-      <p>Osteology is the study of bones.</p>
 
-      <h3>Functions of Bones</h3>
-      <ul>
-        <li>Support</li>
-        <li>Protection</li>
-        <li>Movement</li>
-        <li>Blood cell production</li>
-        <li>Mineral storage</li>
-      </ul>
 
       <h3>Osteology MCQ Quiz</h3>
       <div id="questions"></div>
