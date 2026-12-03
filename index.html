@@ -123,12 +123,48 @@ footer {
 </section>
 
 <script>
+
 function showModule(module) {
+  const notes = {
+    "Osteology": `
+      <h2>OSTEOLOGY</h2>
+      <p>Osteology is the study of bones.</p>
+      <h3>Functions of bones</h3>
+      <ul>
+        <li>Support the body</li>
+        <li>Protection of internal organs</li>
+        <li>Movement</li>
+        <li>Blood cell production</li>
+        <li>Mineral storage</li>
+      </ul>
+      <h3>Classification of bones</h3>
+      <ul>
+        <li>Long bones – Femur</li>
+        <li>Short bones – Carpals</li>
+        <li>Flat bones – Sternum</li>
+        <li>Irregular bones – Vertebrae</li>
+        <li>Sesamoid bones – Patella</li>
+      </ul>
+      <h3>Structure of a long bone</h3>
+      <ul>
+        <li>Diaphysis</li>
+        <li>Epiphysis</li>
+        <li>Metaphysis</li>
+        <li>Periosteum</li>
+        <li>Medullary cavity</li>
+      </ul>
+    `,
+    "Arthrology": "<h2>Arthrology</h2><p>Study of joints.</p>",
+    "Myology": "<h2>Myology</h2><p>Study of muscles.</p>",
+    "Neuroanatomy": "<h2>Neuroanatomy</h2><p>Study of the nervous system.</p>",
+    "Cardiovascular System": "<h2>Cardiovascular System</h2><p>Study of the heart and blood vessels.</p>",
+    "Respiratory System": "<h2>Respiratory System</h2><p>Study of the respiratory system.</p>"
+  };
+
   document.getElementById("moduleContent").innerHTML =
-    "<h2>" + module + "</h2>" +
-    "<p>Medical notes and learning materials for " +
-    module + " will appear here.</p>";
+    notes[module] || "<h2>" + module + "</h2><p>Notes coming soon.</p>";
 }
+
 </script>
 </body>
 </html>
